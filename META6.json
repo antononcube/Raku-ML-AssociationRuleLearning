@@ -1,15 +1,14 @@
 {
     "name": "ML::AssociationRuleLearning",
     "description": "Package for association rule learning. (Apriori, Eclat, support, confidence, lift, leverage, conviction.)",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "authors": [
         "Anton Antonov"
     ],
     "auth": "zef:antononcube",
     "depends": [
         "Data::Reshapers:ver<0.1.9+>",
-        "ML::TriesWithFrequencies:ver<0.6.6+>:api<2>",
-        "Data::ExampleDatasets:ver<0.2.4+>"
+        "ML::TriesWithFrequencies:ver<0.6.6+>:api<2>"
     ],
     "build-depends": [],
     "provides": {
