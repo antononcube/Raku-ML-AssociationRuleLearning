@@ -79,7 +79,7 @@ class ML::AssociationRuleLearning::Apriori
 
         # Find initial, single frequent sets
         # Make single items baskets trie
-        my $trBase = trie-create(self.really-flat(@!transactions).map({[$_,]}).Array);
+        my $trBase = trie-create(self.really-flat(@!transactions).map({[$_.Str,]}).Array);
 
         # Remove the items that are not frequent enough
         $trBase = $trBase.remove-by-threshold($min-support * $!nTransactions);
@@ -106,7 +106,7 @@ class ML::AssociationRuleLearning::Apriori
             last if !@candidates;
 
             # Make trie with viable candidates
-            my $trSets = trie-create(@candidates);
+            my $trSets = trie-create(@candidates>>.Str);
 
             # Remove transactions that are not frequent enough
             my $trSets2 = $trSets.remove-by-threshold($min-support * $!nTransactions);
