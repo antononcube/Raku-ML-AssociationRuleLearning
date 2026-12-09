@@ -1,9 +1,8 @@
 use v6.d;
 use Test;
 
-# use lib <. lb>;
+# use lib <. lib>;
 use ML::AssociationRuleLearning;
-use Data::ExampleDatasets;
 use Data::Reshapers;
 
 my @dsTitanic = get-titanic-dataset();
